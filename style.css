@@ -1,2 +1,8 @@
 body { font-family: sans-serif; color: #333; }
 h1   { color: navy; }
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  body { background: #1a1a1a; color: #eee; }
+  h1   { color: #88aaff; }
+}
