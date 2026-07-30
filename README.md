@@ -1,5 +1,7 @@
 # My App
 A simple demo project.
 
-## Changelog
-- v1.1: minor fixes
+## Pages
+- Home: index.html
+- About: about.html
+- Contact: contact.html
